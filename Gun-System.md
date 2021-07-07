@@ -6,8 +6,8 @@ centurion's Gun System is easily customizable gun framework using pre-made or cu
 
 In centurion's [[Gun System|Gun System]], 3 important things are here for framework!
 
-* [[Behaviour|Gun Behaviour System]]
-* [[Position Handle|Gun Position Handle System]]
+* [[Behaviour|Gun Behaviour]]
+* [[Position Handle|Gun Position Handle]]
 * [[Base Audio|class:GunBaseAudio]]
 
 Basically, you get [[Position Handle|class:GunPositionHandleWrapper]]'s input in [[Behaviour|class:GunBehaviourWrapper]]
