@@ -1,7 +1,7 @@
 ## What is Position Handle?
 
 Position Handle is class that moves Gun model using [[Gun Handles|class:GunHandle]]  
-it's position handle is wrapped with [[PositionHandleWrapper|class:PositionHandleWrapper]] within [[Gun|class:Gun]] class
+position handle scripts are wrapped in [[PositionHandleWrapper|class:PositionHandleWrapper]] for [[Gun|class:Gun]] class
 
 ## Pre-made Position Handles
 
