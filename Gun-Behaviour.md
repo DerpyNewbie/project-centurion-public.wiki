@@ -19,4 +19,3 @@ OnGripHandlePickup     | Grip Handle has picked up    | Yes
 OnGripHandleTrigger    | Grip Handle has used         | Yes
 OnGripHandleDrop       | Grip Handle has dropped      | Yes
 ###### if Has Hand Info is yes, events can have suffix that specifies which hand (Left, Right, None) has triggered that event.
-
