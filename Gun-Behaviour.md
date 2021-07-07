@@ -9,6 +9,9 @@ Gun Behaviour works using event methods!
 
 ## Pre-made Gun Behaviours
 
+* [[Default Gun Behaviour|class:DefaultGunBehaviour]]
+* [[Cocking Gun Behaviour|class:CockingGunBehaviour]]
+
 ## Supported Events
 
 Event Name             | Triggers When                | Has Hand Info
