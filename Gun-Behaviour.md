@@ -6,6 +6,8 @@ Gun Behaviour is U# Class that specifies what does happen when interact has occu
 
 Gun Behaviour works using event methods!
 
+## Supported Events
+
 Event Name             | Triggers When                | Has Hand Info
  --------------------- | ---------------------------- | ----
 Shoot                  | Trigger Handle has used      | No
