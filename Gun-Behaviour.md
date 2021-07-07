@@ -1,10 +1,13 @@
 ## What is Gun *Behaviour*?
 
-Gun Behaviour is U# Class that specifies what does happen when interact has occurred on [[Gun Handle|class:GunHandle]]
+Gun Behaviour is U# Class that specifies what does happen when interact has occurred on [[Gun Handle|class:GunHandle]]  
+it's position handle script is wrapped in [[GunBehaviourWrapper|class:GunBehaviourWrapper]] within [[Gun|class:Gun class]] 
 
 ## Okay, But how does it work?
 
 Gun Behaviour works using event methods!
+
+## Pre-made Gun Behaviours
 
 ## Supported Events
 
