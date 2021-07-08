@@ -12,7 +12,7 @@ Gun Behaviour works using event methods!
 * [[Default Gun Behaviour|class:DefaultGunBehaviour]]
 * [[Cocking Gun Behaviour|class:CockingGunBehaviour]]
 
-## Supported Events
+## Events
 
 Event Name             | Triggers When                | Has Hand Info
  --------------------- | ---------------------------- | ----
