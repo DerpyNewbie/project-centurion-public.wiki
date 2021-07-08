@@ -1,6 +1,6 @@
 ## Overview
 
-PositionHandleWrapper wraps custom [[Gun Position Handle|Gun Position Handle]] class and makes easier to interact inside [[Gun|class:Gun]]
+GunPositionHandleWrapper wraps custom [[Gun Position Handle|Gun Position Handle]] class and makes easier to interact inside [[Gun|class:Gun]]
 
 ## Methods
 
