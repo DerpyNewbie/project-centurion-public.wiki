@@ -2,7 +2,7 @@
 
 GunBaseAudio class contains basic audio clips in it to make it easier for [[Gun|class:Gun]] handle audio stuff
 
-## Supported Events
+## Events
 
 Event Name           | Event Timing
  ------------------- | -----------
@@ -11,7 +11,7 @@ Audio Trigger Drop   | On Trigger Handle is dropped
 Audio Grip Pickup    | On Grip Handle is picked up
 Audio Grip Drop      | On Grip Handle is dropped
 
-## Supported Parameters
+## Parameters
 
 Parameter Name | Description                               | Default Value
  ------------- | ----------------------------------------- | ------------
