@@ -10,5 +10,5 @@ In centurion's [[Gun System|Gun System]], 3 important things are here for framew
 * [[Position Handle|Gun Position Handle]]
 * [[Base Audio|class:GunBaseAudio]]
 
-Basically, you get [[Position Handle|class:GunPositionHandleWrapper]]'s input in [[Behaviour|class:GunBehaviourWrapper]]
+Basically, you get [[Position Handle|class:PositionHandleWrapper]]'s input in [[Behaviour|class:GunBehaviourWrapper]]
 thru [[Gun|class:Gun]] using kind of event system.
