@@ -1,6 +1,6 @@
 ## Overview
 
-GunAttachment is an class that holds GameObjects to activate/deactivate on certain [[Gun|class:Gun]] event
+GunAttachment is an class that holds GameObjects to activate/deactivate on certain [[Gun|class:Gun]] event.  
 used for stuff like ACOG's scope camera enabling on pickup
 
 ## Parameters
