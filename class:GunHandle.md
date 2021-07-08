@@ -1,4 +1,4 @@
-## About 
+## Overview
 
 Gun Handle is an way to interact with [[Gun System|Gun System]] using `VRC_Pickup` component
 
