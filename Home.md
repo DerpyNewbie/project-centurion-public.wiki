@@ -24,4 +24,12 @@ welcome to project-centurion documentation!
     * class [[GunHaptic|class:GunHaptic]]
     * class [[GunMaterialChangerWrapper|class:GunMaterialChangerWrapper]]
     * class [[GunRicochetRaycaster|class:GunRicochetRaycaster]] (Obsolete)
-
+  * namespace [[System|System]]
+    * class [[GameManager|class:GameManager]]
+    * class [[PlayerManager|class:PlayerManager]]
+  * class [[HitDisplay|class:HitDisplay]]
+  * class [[PlayerCollider|class:PlayerCollider]]
+  * class [[PlayerHumanoidColliderFollower|class:PlayerHumanoidColliderFollower]]
+  * class [[ShooterPlayer|class:ShooterPlayer]]
+  * class [[SpeedChecker|class:SpeedChecker]]
+  * class [[Target|class:Target]]
