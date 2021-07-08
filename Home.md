@@ -10,5 +10,12 @@ welcome to project-centurion documentation!
   * namespace [[PositionHandle|Gun Position Handle]]
     * class [[GunPositionHandleWrapper|class:GunPositionHandleWrapper]]
   * class [[Gun|class:Gun]]
+  * class [[GunAttachment|class:GunAttachment]]
+  * class [[GunBullet|class:GunBullet]]
+  * class [[GunBulletHolder|class:GunBulletHolder]]
+  * class [[GunBulletShooter|class:GunBulletShooter]]
   * class [[GunHandle|class:GunHandle]]
+  * class [[GunHaptic|class:GunHaptic]]
+  * class [[GunMaterialChangerWrapper|class:GunMaterialChangerWrapper]]
+  * class [[GunRicochetRaycaster|class:GunRicochetRaycaster]] (Obsolete)
 
