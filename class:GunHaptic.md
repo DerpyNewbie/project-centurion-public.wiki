@@ -1,6 +1,6 @@
 ## Overview
 
-GunHaptic holds haptic information for Gun interactions
+GunHaptic holds haptic information for [[Gun System|Gun System]] interactions
 
 ## Methods
 
