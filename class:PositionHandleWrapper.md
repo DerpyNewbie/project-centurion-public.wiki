@@ -13,7 +13,9 @@ MoveToPosition | Moves [[TriggerHandle\|class:GunHandle]] to specified position
 TryGetHandle   | Tries to get [[GunHandle\|class:GunHandle]] from current [[PositionHandle\|Gun Position Handle]] by `Handle Type ID`
 TryGetHandleType | Tries to get [[GunHandle\|class:GunHandle]]'s `Handle Type ID`
 
-## Handle Type ID
+## Handle Type ID (Int)
+
+Handle Type ID is basically enum. but because Udon does not support user-defined enum, it's just an integer!
 
 Handle Name | Description            | Handle ID
  ---------- | ---------------------- | --------
