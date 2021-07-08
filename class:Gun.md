@@ -1,4 +1,4 @@
-## About
+## Overview
 
 Gun class wraps all Gun System components and invokes [[Gun Handle|class:GunHandle]] events for them.
 
