@@ -1,7 +1,7 @@
 welcome to project-centurion documentation!
 
 ## Devlog
-* [[#1 なんでこんなの書いてるかって? (あんまりない)進捗をあるように見せるためさ!|devlog:#1-なんでこんなの書いてるかって? (あんまりない)進捗をあるように見せるためさ!]]
+* [[#1 なんでこんなの書いてるかって? (あんまりない)進捗をあるように見せるためさ!|devlog:#1]]
 
 ## Class Overview
 * namespace [[Shooter|Home]]
