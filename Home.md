@@ -1,6 +1,9 @@
 welcome to project-centurion documentation!
 
-## Page Overview
+## Devlog
+* [[#1 なんでこんなの書いてるかって? (あんまりない)進捗をあるように見せるためさ!|devlog:#1-なんでこんなの書いてるかって? (あんまりない)進捗をあるように見せるためさ!]]
+
+## Class Overview
 * namespace [[Shooter|Home]]
   * namespace [[Gun|Gun System]]
     * namespace Audio
