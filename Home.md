@@ -3,7 +3,24 @@ welcome to project-centurion documentation!
 ## Devlog
 * [[#1 なんでこんなの書いてるかって? (あんまりない)進捗をあるように見せるためさ!|devlog:#1]]
 
-## Class Overview
+## Current Class Overview
+* namespace [[Gun|Gun System v2]]
+  * namespace [[v2|Gun System v2]]
+    * namespace [[Behaviour|Gun System v2 Behaviour]]
+    * class [[GunAudioDataStore|class:GunAudioDataStore]]
+    * class [[GunBulletDataStore|class:GunBulletDataStore]]
+    * class [[GunHandle2|class:GunHandle2]]
+      - class [[GunHandleCallbackBase|class:GunHandleCallbackBase]]
+    * class [[GunHolster|class:GunHolster]]
+    * class [[GunManager|class:GunManager]]
+      - class [[GunManagerCallbackBase|class:GunManagerCallbackBase]]
+    * class [[GunSummoner|class:GunSummoner]]
+    * class [[GunVariantData|class:GunVariantData]]
+    * class [[LocalGun|class:LocalGun]]
+    * class [[RemoteGun|class:RemoteGun]]
+
+
+## (Outdated) Class Overview
 * namespace [[Shooter|Home]]
   * namespace [[Gun|Gun System]]
     * namespace Audio
