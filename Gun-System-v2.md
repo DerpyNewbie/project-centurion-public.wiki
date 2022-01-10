@@ -1,5 +1,4 @@
-# About
-
+## Description
 Gun System v2 is made especially for creating VR-FPS level guns easily with capability of massive instances of it.
 
 it breaks in 3 parts:
