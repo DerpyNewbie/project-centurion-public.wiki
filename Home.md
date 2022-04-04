@@ -1,7 +1,6 @@
-welcome to project-centurion documentation!
+# WARNING: must of these are outdated! I'll have to update this before the release :(
 
-## Devlog
-* [[#1 なんでこんなの書いてるかって? (あんまりない)進捗をあるように見せるためさ!|devlog:#1]]
+welcome to project-centurion documentation!
 
 ## Current Class Overview
 * namespace [[Gun|Gun System v2]]
